@@ -1,0 +1,197 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.nav-page {
+  display: flex;
+  justify-content: space-around;
+}
+.btn {
+  display: flex;
+  gap: 15px;
+  padding: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+.btn button {
+  background: none;
+  padding: 8px 16px;
+  color: #000;
+  border: none;
+  font-size: 16px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.img-section {
+  background-image: url("assets/backgroundimg");
+  background-size: max(800px);
+  background-position: left;
+  background-repeat: no-repeat;
+  height: 70vh;
+  position: relative;
+}
+.text-section {
+  position: absolute;
+  left: 836px;
+  top: 40px;
+  padding: 100px 30px;
+  margin: 10px;
+}
+.text-section h2 {
+  font-size: 70px;
+  font-family: serif;
+  padding: 10px 5px;
+  margin: 10px 0px 10px;
+}
+.text-section p {
+  font-family: serif;
+  padding: 10px 5px;
+  margin: 10px 0px 10px;
+  font-size: 15px;
+}
+.text-section a {
+  text-decoration: underline rgb(232, 142, 142);
+  color: #000;
+}
+.text-section button {
+  color: white;
+  border-radius: 30px;
+  background-color: #a79770;
+  font-weight: bold;
+  border: none;
+  padding: 12px 40px;
+  margin: 10px;
+  text-align: center;
+}
+
+.back {
+  background-color: rgb(226, 228, 229);
+  text-align: center;
+}
+.layout {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  height: 850px;
+  padding: 100px 150px;
+  gap: 40px;
+}
+.inner-div {
+  position: relative;
+  top: 250px;
+  left: auto;
+  color: white;
+}
+
+.box {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  font-size: 20pxpx;
+  font-family: "Times New Roman", Times, serif;
+}
+.box1 {
+  background-image: url(assets/woman-taking-photo.jpg);
+}
+.box2 {
+  background-image: url(assets/close-up);
+}
+.box3 {
+  background-image: url(assets/man-posing.jpg);
+}
+.box4 {
+  background-image: url(assets/man-smiling);
+}
+.box5 {
+  background-image: url(assets/photographer-man.jpg);
+}
+.box6 {
+  background-image: url(assets/side-view);
+}
+.last-page {
+  background-image: url("assets/gfgfggfggg.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  /* position: relative; */
+  display: flex;
+  opacity: 0.8;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+}
+.contact-us {
+  width: 45%;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+  color: white;
+  margin: 10px 30px 10px;
+}
+#main-con {
+  margin-top: 0px;
+}
+#para-field {
+  margin: 15px 0;
+  padding: 10px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+#para {
+  color: #ffffff;
+  text-decoration: underline;
+}
+#con-btn {
+  border-radius: 30px;
+  padding: 10px 40px;
+  margin: 20px 0;
+  border: 2px solid white;
+  background-color: transparent;
+  color: white;
+  font-weight: 16px;
+  text-shadow: white;
+  cursor: pointer;
+}
+#con-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.reg-page {
+  width: 100%;
+  margin-right: 100px;
+}
+
+.input-field {
+  padding: 0px 60px 30px;
+  margin: 20px;
+}
+
+.textarea-field {
+  width: 60%;
+  padding: 10px 30px;
+  margin: 10px;
+  height: 50px;
+}
+
+#button-field {
+  padding: 15px 200px;
+  border-radius: 20px;
+  background-color: #a79770;
+  border: none;
+  color: white;
+  font-size: 20px;
+}
+
+footer div {
+  color: white;
+  background-color: #2d2d2d;
+  padding: 90px 600px 10px 500px;
+  font: size 15px;
+  text-align: center;
+}
+footer div :first-child {
+  margin-bottom: 50px;
+}
+footer {
+  height: 50px;
+}
